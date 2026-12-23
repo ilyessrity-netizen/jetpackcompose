@@ -19,7 +19,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.partiejetpackcompose.composantes.MyButton
 import com.example.partiejetpackcompose.ui.theme.PartiejetpackcomposeTheme
+import com.example.partiejetpackcompose.composantes.MyButton
 
 // 1. La classe principale de votre écran Android
 class MainActivity : ComponentActivity() {
@@ -55,12 +57,7 @@ fun MyCounter(){
 
     Column(Modifier.padding(top = 20.dp)) {
         Text("compteur : $compteur")
-        Button(onClick = { compteur = compteur + 1 }) { Text("augmenter par 1") }
+        MyButton("compter")
+
     }
-
-
-
-
-
-
 }
