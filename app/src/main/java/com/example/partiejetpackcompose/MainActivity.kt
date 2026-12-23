@@ -34,7 +34,7 @@ fun PremiereComposante() {
 @Composable
 fun MyTitre() {
     var s = ""
-    for(i in 1..100){
+    for(i in 1..20){
         s+= i.toString()
     }
     Text(s,Modifier.padding(40.dp),fontSize = 30.sp)
